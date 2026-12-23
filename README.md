@@ -21,8 +21,8 @@ Real-time chat with groups, media, voice notes, and typing and seen indicators. 
 
 `Node.js` `Socket.IO` `MongoDB` `Redis` `React`
 
-### IELTS ZONE, in progress (private repository)
-A platform for a learning center with several branches: a FastAPI backend, a Flutter app and a React admin panel. Permissions depend on both the role and the branch.
+### IELTS ZONE, in development (private repository)
+An independent project, not in official use yet: a platform for a learning center with several branches, with a FastAPI backend, a Flutter app and a React admin panel. Permissions depend on both the role and the branch.
 
 `FastAPI` `PostgreSQL` `Redis` `Flutter` `React`
 
