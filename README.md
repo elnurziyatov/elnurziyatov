@@ -17,7 +17,7 @@ A bot that greets each family member in the right Telegram group every morning. 
 `Python` `aiogram` `PostgreSQL` `Alembic` `APScheduler` `Docker`
 
 ### [Messenger](https://github.com/elnurziyatov/messenger-app)
-Real-time chat with groups, media and voice notes. Every socket event checks that the sender belongs to the chat.
+Real-time chat with groups, media, voice notes, and typing and seen indicators. Sign-in uses short-lived access tokens and a refresh token in an httpOnly cookie.
 
 `Node.js` `Socket.IO` `MongoDB` `Redis` `React`
 
